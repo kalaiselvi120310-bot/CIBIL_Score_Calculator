@@ -1,0 +1,72 @@
+A) Project Overview
+
+The CIBIL Score Calculator is a Python-based mini project that simulates a real-world credit scoring system.
+
+The application calculates a credit score ranging from 300 to 900 based on important financial parameters such as payment history, credit utilization, credit history length, credit mix, and recent credit inquiries.
+
+The system then categorizes the score into different levels like Excellent, Very Good, Good, Fair, and Poor, similar to actual credit rating systems.
+
+Additionally, the project stores the calculated results in a CSV file for record keeping and future reference.
+
+B) Objective
+
+The objective of this project is to:
+
+Understand how credit scoring systems work
+
+Implement weighted scoring logic in Python
+
+Practice file handling using CSV
+
+Build a real-world finance-based mini application
+
+C) Key Features
+
+✔ Calculates credit score (300–900 range)
+✔ Uses weighted percentage scoring system
+✔ Classifies credit rating automatically
+✔ Saves results in CSV format
+✔ Records date and time of calculation
+✔ Supports multiple user entries
+
+D) Technologies Used
+
+Python
+
+CSV Module
+
+OS Module
+
+Datetime Module
+
+E) Scoring Factors and Weightage
+Factor	Weightage
+Payment History	35%
+Credit Utilization	30%
+Credit History Length	15%
+Credit Mix	10%
+Credit Inquiries	10%
+
+The weighted scoring logic ensures that important financial behaviors such as timely payments and low credit utilization have higher impact on the final score.
+
+F) Output
+
+The system displays:
+
+Calculated Credit Score
+
+Score Category
+
+It also generates a file named:
+
+cibil_report.csv
+
+Which contains:
+
+Name
+
+Score
+
+Category
+
+Date & Time
